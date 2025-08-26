@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>S. Prithisha Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+<h1>S. Prithisha</h1>
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About Me</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#activities">Extracurricular Activities</a></li>
+<li><a href="#references">References</a></li>
+<li><a href="#academic">Academic Information</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#work">Work in Progress</a></li>
+<li><a href="#email">Email</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section id="home">
+<h2>Welcome to My Portfolio</h2>
+<p>This is the personal portfolio of S. Prithisha.</p>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am a passionate learner and aspiring professional. I love exploring new technologies and contributing to creative projects.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<ul>
+<li>HTML, CSS, JavaScript</li>
+<li>Python</li>
+<li>Problem Solving</li>
+<li>Team Collaboration</li>
+</ul>
+</section>
+
+<section id="activities">
+<h2>Extracurricular Activities</h2>
+<ul>
+<li>Volunteering</li>
+<li>Public Speaking</li>
+<li>Debates and Quizzes</li>
+</ul>
+</section>
+
+<section id="references">
+<h2>References</h2>
+<p>Available upon request.</p>
+</section>
+
+<section id="academic">
+<h2>Academic Information</h2>
+<ul>
+<li>School/College Name</li>
+<li>Degree: [Your Degree]</li>
+<li>CGPA / Percentage: [Your Score]</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<form id="contactForm">
+<input type="text" placeholder="Your Name" required />
+<input type="email" placeholder="Your Email" required />
+<textarea placeholder="Your Message" required></textarea>
+<button type="submit">Send</button>
+</form>
+</section>
+
+<section id="work">
+<h2>Work in Progress</h2>
+<p>Projects under development will appear here soon.</p>
+</section>
+
+<section id="email">
+<h2>Email</h2>
+<p>You can email me at: <a href="mailto:yourname@example.com">yourname@example.com</a></p>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2025 S. Prithisha. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
